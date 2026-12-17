@@ -37,6 +37,8 @@ _SHAPES_BY_CATEGORY = {
 _INTERFACE_KEYWORD_BUCKETS = (
     ('qsfp', 'qsfp'), ('osfp', 'qsfp'), ('cfp', 'qsfp'), ('cxp', 'qsfp'), ('cdfp', 'qsfp'), ('cpak', 'qsfp'),
     ('sfp', 'sfp'), ('xfp', 'sfp'), ('gbic', 'sfp'), ('x2', 'sfp'), ('xenpak', 'sfp'),
+    # Must precede the cellular '5g' keyword below, which would otherwise match 2.5gbase-t/5gbase-t.
+    ('base-t', 'copper'),
     ('virtual', 'virtual'), ('bridge', 'virtual'), ('lag', 'virtual'),
     ('ieee802', 'virtual'), ('wireless', 'virtual'), ('gsm', 'virtual'), ('cdma', 'virtual'),
     ('lte', 'virtual'), ('4g', 'virtual'), ('5g', 'virtual'),

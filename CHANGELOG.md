@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented in this file.
 
+## [0.2.1] - 2026-12-17
+
+### Fixed
+
+- `2.5gbase-t` and `5gbase-t` interfaces defaulted to the tiny virtual/cellular marker size
+  (their type names contain "5g") instead of the copper RJ-45 size.
+
 ## [0.2.0] - 2026-07-26
 
 Rebuilt the standalone Flask/JS tool as a native NetBox plugin.
